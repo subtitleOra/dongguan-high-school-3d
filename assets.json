@@ -1,0 +1,1748 @@
+[
+  {
+    "path": "outputs/东莞中学_精修08_流畅版.blend",
+    "group": "start",
+    "size": 122924461,
+    "sha256": "c592ed866e28e262477ad92f7cfb55b426588d05b58c2bc240761383f62a834b",
+    "parts": [
+      {
+        "name": "campus-v8.part001",
+        "size": 100663296,
+        "sha256": "91965c866c772384b563db4525238cab60349d4df9f3bcf0bc1f5a2ed0b5bc64"
+      },
+      {
+        "name": "campus-v8.part002",
+        "size": 22261165,
+        "sha256": "c2b94b421184c19455b917c48a17577c3b9ad92469ac1f86c6c360350d1a3dc9"
+      }
+    ]
+  },
+  {
+    "path": "outputs/东莞中学_精修07_流畅版.blend",
+    "group": "build",
+    "size": 110645602,
+    "sha256": "2f2740f5c7b589d85306e7be354efe70d55934159f97f50c844f242e56e4b7bb",
+    "parts": [
+      {
+        "name": "campus-v7.part001",
+        "size": 100663296,
+        "sha256": "3894aa1e0a156b694a02c7ff81f4e01e3f6a49cccd6dcd705d673d5457d2ebea"
+      },
+      {
+        "name": "campus-v7.part002",
+        "size": 9982306,
+        "sha256": "4bd6a2f68a81648186bdbabc1e9d5e15707670152a99e414e00fd27d0eee33c5"
+      }
+    ]
+  },
+  {
+    "path": "originals/90度全校来回扫描.MP4",
+    "group": "videos",
+    "size": 3760731782,
+    "sha256": "a7decf247b6384bbe54f11651a514e4cf8bdfef65d87681287743e8af92e8fc7",
+    "parts": [
+      {
+        "name": "video-00.part001",
+        "size": 100663296,
+        "sha256": "2fd43cb3081a98b3b7e8791d9920671595c2c4734aff46c2076e468c195880a7"
+      },
+      {
+        "name": "video-00.part002",
+        "size": 100663296,
+        "sha256": "9b3530ecea6711b1936992793285e161cff2af32b3cb983cc153005cee4e229e"
+      },
+      {
+        "name": "video-00.part003",
+        "size": 100663296,
+        "sha256": "a64e967c7b4b6b095fc9daf8e427050ba9db5446cc6297732a50e151c14a2d86"
+      },
+      {
+        "name": "video-00.part004",
+        "size": 100663296,
+        "sha256": "4197f5f9d02c3add4f15d6b080a5611bc3bd274a5915c6f88b46f51e210f1999"
+      },
+      {
+        "name": "video-00.part005",
+        "size": 100663296,
+        "sha256": "501be5b52e4e099135b91fd037abed000b78b1bc16bc95f825267f689cdede20"
+      },
+      {
+        "name": "video-00.part006",
+        "size": 100663296,
+        "sha256": "9b3d1b9f14bd5d3b2582f394853170173a50fd29db164587ae2c278a9c35acc2"
+      },
+      {
+        "name": "video-00.part007",
+        "size": 100663296,
+        "sha256": "3c417d23b3bfb8fa62923893755774df18efc62e283217b4ef28c8f6a916d69d"
+      },
+      {
+        "name": "video-00.part008",
+        "size": 100663296,
+        "sha256": "4be6e8ac5fa9842a66d4f414a648e2e524edfb7a92795aa8536b0f4d832a0361"
+      },
+      {
+        "name": "video-00.part009",
+        "size": 100663296,
+        "sha256": "d1aead144e3e6069619f70c8310dd0e073244588ba6c1890c18686084ba32c50"
+      },
+      {
+        "name": "video-00.part010",
+        "size": 100663296,
+        "sha256": "b9a848f9a2d4e4603dc26efb9bdb052243e767fc1ec4e9a78e866ca385e6c85c"
+      },
+      {
+        "name": "video-00.part011",
+        "size": 100663296,
+        "sha256": "9567d0b3c5d14f4f9ca85720e45e6d4fee62365673be028988b14ab97d76595d"
+      },
+      {
+        "name": "video-00.part012",
+        "size": 100663296,
+        "sha256": "448e506dfff2dfdf7c362e0c4bd5bc2f250800ffa55190ee1d48561a76311799"
+      },
+      {
+        "name": "video-00.part013",
+        "size": 100663296,
+        "sha256": "52ad662550852c27c7ff869b76c28d766adad63ab81f66c18e89fc8fa0cdd26e"
+      },
+      {
+        "name": "video-00.part014",
+        "size": 100663296,
+        "sha256": "a331b26e4fad70da19f66cf0e271179ee7c89e53fac6fdb39b53128d87cd358d"
+      },
+      {
+        "name": "video-00.part015",
+        "size": 100663296,
+        "sha256": "e9dd395cfea5473260808ce549dc35a98944d4720d0a32521766934d9938809b"
+      },
+      {
+        "name": "video-00.part016",
+        "size": 100663296,
+        "sha256": "dbc77003113129cfebdb9bee3509c21dbd0305c5972c094874473f4d76d2c66e"
+      },
+      {
+        "name": "video-00.part017",
+        "size": 100663296,
+        "sha256": "9295509b64f476ad177c4a1e7ac3444170c9121995beb1acdf18c4df63aa3ffc"
+      },
+      {
+        "name": "video-00.part018",
+        "size": 100663296,
+        "sha256": "814c6f64e1c231baf6ae895e629307ab3bfc99eb17a04d249fbb153f6336502a"
+      },
+      {
+        "name": "video-00.part019",
+        "size": 100663296,
+        "sha256": "42a626e2d17031ae8155095cdec7f4a0a5c0fda15594c1b0bdc51519070ae358"
+      },
+      {
+        "name": "video-00.part020",
+        "size": 100663296,
+        "sha256": "e4eace3c7a8a4f0859dc702269b082d44f9223d77fec0516b1830d0f86cdb799"
+      },
+      {
+        "name": "video-00.part021",
+        "size": 100663296,
+        "sha256": "8c0da2fa36b5e81ad20f69fd830b109e70c8dc54d2858303a6968308d0b209f3"
+      },
+      {
+        "name": "video-00.part022",
+        "size": 100663296,
+        "sha256": "0cf6c934a6e44789ca5e5663eb639c69824918ee770165cf351a4259e04cad53"
+      },
+      {
+        "name": "video-00.part023",
+        "size": 100663296,
+        "sha256": "b1bae8c5332c03f469db6f73f11a82c5e672f53617f63bc968083e532906ff32"
+      },
+      {
+        "name": "video-00.part024",
+        "size": 100663296,
+        "sha256": "20172d77d219640dbfcf07cd0bfe411f8512bc4c8c1589e2263ca6c3c58b9ed7"
+      },
+      {
+        "name": "video-00.part025",
+        "size": 100663296,
+        "sha256": "5068a90886339df57883fbf9b40f0a3b77461bad389f5ee923e5f39c58c2ceba"
+      },
+      {
+        "name": "video-00.part026",
+        "size": 100663296,
+        "sha256": "bda73c28b1f02be24f0a3bea40064035953332a9bc4095a685b03ff8627967e0"
+      },
+      {
+        "name": "video-00.part027",
+        "size": 100663296,
+        "sha256": "6d2028e3472b860b52e6856039c3de2185b821fbd70e610173ecbfa66bcd7b75"
+      },
+      {
+        "name": "video-00.part028",
+        "size": 100663296,
+        "sha256": "88b5652ea464da3e1d7269f2ac7f347a82a47adf41fa97581583bc238abc23e3"
+      },
+      {
+        "name": "video-00.part029",
+        "size": 100663296,
+        "sha256": "e2d6f7abc775feefd220603ba028f3c443be7e6338aa42b32b3b1644406d8b1f"
+      },
+      {
+        "name": "video-00.part030",
+        "size": 100663296,
+        "sha256": "6207c2a9f3e357603bffea8d4d495154dd68505084babcf5c3803eb5a15564cf"
+      },
+      {
+        "name": "video-00.part031",
+        "size": 100663296,
+        "sha256": "7c6e5d9e8171476d693a1daccc9be16dc80727450cf740a49107f27338d0f99f"
+      },
+      {
+        "name": "video-00.part032",
+        "size": 100663296,
+        "sha256": "0395d0f3f2c6edb14c960a55ef251ce21df76443b5fbed5ffd9d2b1aab271151"
+      },
+      {
+        "name": "video-00.part033",
+        "size": 100663296,
+        "sha256": "2b5bc44ef5448923d0eb0cb943736cbb1c7d0e3900cc7cb53b6bc5741c034f1c"
+      },
+      {
+        "name": "video-00.part034",
+        "size": 100663296,
+        "sha256": "03d136ce2f6c3202180a00c3165efcb2793fc828dcdba7e2ffd928555c67cea3"
+      },
+      {
+        "name": "video-00.part035",
+        "size": 100663296,
+        "sha256": "95a0b027c2615acdce79ae5a18b83a08b4bef3b93e9e181c6f6d503b64ab659f"
+      },
+      {
+        "name": "video-00.part036",
+        "size": 100663296,
+        "sha256": "d3576dd21ebb92d7d9123e51aa0f5f6f93f793877fcc91f580cf4aeba31853c5"
+      },
+      {
+        "name": "video-00.part037",
+        "size": 100663296,
+        "sha256": "a83f19895ea48f66e4f6a8d6e211fa41759b68a05777cfb32464f726f58b7d49"
+      },
+      {
+        "name": "video-00.part038",
+        "size": 36189830,
+        "sha256": "06ea1229c54061d4abffc641fcb5bdb63d77080e9723a781040cf0287611ba19"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250304175406_0348_D (720p).mp4",
+    "group": "videos",
+    "size": 385351728,
+    "sha256": "1d2b89ef55510cdc7571ed23850dc7de0eb6a7a678382d946c34099531e59bb7",
+    "parts": [
+      {
+        "name": "video-01.part001",
+        "size": 100663296,
+        "sha256": "83a3140ebaad0bcb1d2863fea9f2c94e2f0900cc7319d31b481524ba560eb1fe"
+      },
+      {
+        "name": "video-01.part002",
+        "size": 100663296,
+        "sha256": "6463feae1ff8b2fcce8269050c13966034d2354aefe2d919e009017ec8382ee0"
+      },
+      {
+        "name": "video-01.part003",
+        "size": 100663296,
+        "sha256": "a59a93b8932690c3abd26ea5f5dd3dd0b060983965680f67d34be53b5c3e523f"
+      },
+      {
+        "name": "video-01.part004",
+        "size": 83361840,
+        "sha256": "e2d6e1522cffe34cfb5019019de56d47f2e59604ebe1008d2a71e08a4ea91391"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250304175406_0348_D.MP4",
+    "group": "videos",
+    "size": 3760204330,
+    "sha256": "da39bdf780a5b62f4e7f8984f44d8f759fc05a549aeb96cbd69effb88f58df7a",
+    "parts": [
+      {
+        "name": "video-02.part001",
+        "size": 100663296,
+        "sha256": "2cb90e8b999a0046839d36907b4a85560682cecab5c6dcdd401c5a0edd8c203c"
+      },
+      {
+        "name": "video-02.part002",
+        "size": 100663296,
+        "sha256": "8ac7511702a4389b9c4d519d6be64fe6f3f8e7817256fee3b3ca23b11d133c17"
+      },
+      {
+        "name": "video-02.part003",
+        "size": 100663296,
+        "sha256": "c3750060e1dbbe5b851f6ce06ae4edff394433b1770ed9210a62a2c9c545629a"
+      },
+      {
+        "name": "video-02.part004",
+        "size": 100663296,
+        "sha256": "b47aa8d7ae1eea10d1a2c1b38068d147ea36f39af84ca94e15fd678e27f7cfff"
+      },
+      {
+        "name": "video-02.part005",
+        "size": 100663296,
+        "sha256": "5b2bec15628ba64dbab828098397d03195488e6bf197ce597e58519fea1905da"
+      },
+      {
+        "name": "video-02.part006",
+        "size": 100663296,
+        "sha256": "399639d27c1522c0343e21cd8c18ab85fe4f82b3fbdc2038bb96c445adf1b706"
+      },
+      {
+        "name": "video-02.part007",
+        "size": 100663296,
+        "sha256": "857d106596624de0f4463d6e58e42f16e1cea02c0d5e43b43feac960f9c5fe5e"
+      },
+      {
+        "name": "video-02.part008",
+        "size": 100663296,
+        "sha256": "15747ead26c4e782012f5c750ebacca62be09b15ca6a62e4b113b5c5ce9faab0"
+      },
+      {
+        "name": "video-02.part009",
+        "size": 100663296,
+        "sha256": "cf0af6aa62d82db49194406929efac9c6cc7977964d5ae3ba9241c40a166f0ab"
+      },
+      {
+        "name": "video-02.part010",
+        "size": 100663296,
+        "sha256": "db4c2587128226a2ffc41e4cb5aef09c799e43d42478a09bca7ad18d6754b98d"
+      },
+      {
+        "name": "video-02.part011",
+        "size": 100663296,
+        "sha256": "d90981d8e142d6c1182ddc8db445e849a3c579400b6fc5921ab03611364ac2b9"
+      },
+      {
+        "name": "video-02.part012",
+        "size": 100663296,
+        "sha256": "75d160ffc5b6b9d087c30e8208262098dd7453e722e67e366517cd248deb867f"
+      },
+      {
+        "name": "video-02.part013",
+        "size": 100663296,
+        "sha256": "bab4d55e97eae7b12b5950eddc31862c22c2329ea755f4a16c9c9d7efb46ea55"
+      },
+      {
+        "name": "video-02.part014",
+        "size": 100663296,
+        "sha256": "ee30bb4b5f3f2b7d7af0c7ab710eb4d80fa73e58eb00b48ec11ef34ba4b97663"
+      },
+      {
+        "name": "video-02.part015",
+        "size": 100663296,
+        "sha256": "b315abb6e53eb09c6b4c976dabec0d8bcf308498ff506ddf07e8eb17e62ff825"
+      },
+      {
+        "name": "video-02.part016",
+        "size": 100663296,
+        "sha256": "39030904697be3a6bbe01058b1597192a8befe9441ab145d6cc8ae333adb5c90"
+      },
+      {
+        "name": "video-02.part017",
+        "size": 100663296,
+        "sha256": "37d1e470373382f8afd67619c03a8f3b93c8cf483d6b679f284b4597624223f2"
+      },
+      {
+        "name": "video-02.part018",
+        "size": 100663296,
+        "sha256": "646d540ccad0f9c7ca8b22943c2efd505c607af8f1e711873ded50df3f6f4d9b"
+      },
+      {
+        "name": "video-02.part019",
+        "size": 100663296,
+        "sha256": "58ebf409893df4c96dade80874111e12e89d813a0903501f5583c65d9b826543"
+      },
+      {
+        "name": "video-02.part020",
+        "size": 100663296,
+        "sha256": "1408ff2409bcf788d139b1b470ae4e812135c68d2ec590e87c39d79dc9bd43d7"
+      },
+      {
+        "name": "video-02.part021",
+        "size": 100663296,
+        "sha256": "2d96682ebb18c847ae656944e130df25cda1af9c34f6fa4a3cdc49d20ae67962"
+      },
+      {
+        "name": "video-02.part022",
+        "size": 100663296,
+        "sha256": "d9c05e08995d1176ad5ca23dacfc9b74907e123f5da0322a8148625f01f0800f"
+      },
+      {
+        "name": "video-02.part023",
+        "size": 100663296,
+        "sha256": "1f62c4085d81dcbb4b5bb7a09dd4f94f6f77e1df1e46f3872f780852650fed15"
+      },
+      {
+        "name": "video-02.part024",
+        "size": 100663296,
+        "sha256": "d9e5916ab14ff195339af3299d49344e65b22decbb233f045ff8e144d6441617"
+      },
+      {
+        "name": "video-02.part025",
+        "size": 100663296,
+        "sha256": "efab0ec51b791ec7baa2f3a186f7eaa380afed3cf7d12532a3bf4de486b02122"
+      },
+      {
+        "name": "video-02.part026",
+        "size": 100663296,
+        "sha256": "c5a1daeb877f4d35279cea7ce685276ed33191a73960fc177ae5721eb5d76ca2"
+      },
+      {
+        "name": "video-02.part027",
+        "size": 100663296,
+        "sha256": "22066086655f5c1ff6ee7bf6c5fda60335cc7768833042fde3f1b5cc0178357b"
+      },
+      {
+        "name": "video-02.part028",
+        "size": 100663296,
+        "sha256": "ff0086bbb4490fcb9d9c38e4ef62da7c0d62e855d4acf7953cae61c5cd1d4e27"
+      },
+      {
+        "name": "video-02.part029",
+        "size": 100663296,
+        "sha256": "01f892c6f38422031205346a34bdeb8b702adbe90c923c2afc27a62e3c126f74"
+      },
+      {
+        "name": "video-02.part030",
+        "size": 100663296,
+        "sha256": "e6ac491b3c0527dfde2f162b9d7794df1f61f9817ebed91842e049ce1e048c4f"
+      },
+      {
+        "name": "video-02.part031",
+        "size": 100663296,
+        "sha256": "abbb96ced5eea0e4e1187a2a1733425b6b84ee8f6f28ba613502cc7f2171fd78"
+      },
+      {
+        "name": "video-02.part032",
+        "size": 100663296,
+        "sha256": "1748a5f9dd06c0850079b1963ff73a75e66e3077f2a4d22a8683a34143340430"
+      },
+      {
+        "name": "video-02.part033",
+        "size": 100663296,
+        "sha256": "ac90db3165fe7f744a8bf73c483cde20f3c17502bd020ec6009a7bb5e199d1cf"
+      },
+      {
+        "name": "video-02.part034",
+        "size": 100663296,
+        "sha256": "d73b385cc79ec778bf979a2909d98dbe0e1267bfb599f74a5506707c03a7e7e1"
+      },
+      {
+        "name": "video-02.part035",
+        "size": 100663296,
+        "sha256": "6ca6b141774207007892f0f81811b170237d710bedbb1af0ba1a2f2fae722a0f"
+      },
+      {
+        "name": "video-02.part036",
+        "size": 100663296,
+        "sha256": "daa7ddc2604c555f38d1ec43ba536609ce552a7f1c8697a8e0b9f41231ac0c11"
+      },
+      {
+        "name": "video-02.part037",
+        "size": 100663296,
+        "sha256": "43fb51dbdb13884c923cb7f7da28ad66dded353684dd09078cc500f5da665de5"
+      },
+      {
+        "name": "video-02.part038",
+        "size": 35662378,
+        "sha256": "1f38a2d0f972ccf6ab1a26a6489ef8b92232e03c5b1b479e57cbe5b59a1cefa4"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250304180157_0349_D.MP4",
+    "group": "videos",
+    "size": 3760111067,
+    "sha256": "35557b33bcb0203e83afd83e8c8512e0dcec381485433dae19066a59ad44ecc7",
+    "parts": [
+      {
+        "name": "video-03.part001",
+        "size": 100663296,
+        "sha256": "f7f8f38147b1722d9cfe50b9e69c66fcaecd39a9c89dbe25db8e5de425b4b95a"
+      },
+      {
+        "name": "video-03.part002",
+        "size": 100663296,
+        "sha256": "11be10ae72958addda41640f15f258c91cbebb6cb7cafb28074277825a400763"
+      },
+      {
+        "name": "video-03.part003",
+        "size": 100663296,
+        "sha256": "c4aaab2af111e8931e56861c2bafd1087632c3866c0b8c6de0573893f05aced4"
+      },
+      {
+        "name": "video-03.part004",
+        "size": 100663296,
+        "sha256": "d7b55dbdec75f62e6ecb6e7638d550abbdf78cb744bc39f08bf6c53e68a9b49a"
+      },
+      {
+        "name": "video-03.part005",
+        "size": 100663296,
+        "sha256": "cacc743e54dbec981996017282849b1665c074192f25cbbd1a5a86fe5e92219b"
+      },
+      {
+        "name": "video-03.part006",
+        "size": 100663296,
+        "sha256": "b1565c53cdc8884e5e0de05dd678fba5f9db01c20476bc49f028aacf22293882"
+      },
+      {
+        "name": "video-03.part007",
+        "size": 100663296,
+        "sha256": "11dd1ff183053848bcdaae265e0a2b25db42290ffcf1131583dd908be91393c5"
+      },
+      {
+        "name": "video-03.part008",
+        "size": 100663296,
+        "sha256": "e4c39b424def82b9d5d916c64bec7bc2831bf8b96b1b7e3cb3a1f59d2a2b8902"
+      },
+      {
+        "name": "video-03.part009",
+        "size": 100663296,
+        "sha256": "b8cfbcaa3a47d30ad17faa3fd3651b1cc83bf83fc26d090dbf2cbb338cc13ca0"
+      },
+      {
+        "name": "video-03.part010",
+        "size": 100663296,
+        "sha256": "5634f1804647d19863009964e929bd9a7c8a99b86161771cff84d78cd7023957"
+      },
+      {
+        "name": "video-03.part011",
+        "size": 100663296,
+        "sha256": "987397145384f381e5bff47383a07671feaed8fd140b78acd0ce1ebe1daf2666"
+      },
+      {
+        "name": "video-03.part012",
+        "size": 100663296,
+        "sha256": "8848dda6b7a7947cf2e131d6c0380f2757ade1cdc39eba0dd399aa7839a93113"
+      },
+      {
+        "name": "video-03.part013",
+        "size": 100663296,
+        "sha256": "f9e519d4a6f8cfaf935f329fd819964e98ae6c318f061df4e374f8dbb94f2ac8"
+      },
+      {
+        "name": "video-03.part014",
+        "size": 100663296,
+        "sha256": "a462de727303053b8ebcba4bb95bd0fd58ac51718719699fab16de9ce021bbe4"
+      },
+      {
+        "name": "video-03.part015",
+        "size": 100663296,
+        "sha256": "4cf8d00df29e1ccacbf26991871412728bbb396d9ac614c433f20b58fd897e40"
+      },
+      {
+        "name": "video-03.part016",
+        "size": 100663296,
+        "sha256": "c8e4d020ee0732dc456d78d452310a4cc53755d3222fe46c925474b9effb2476"
+      },
+      {
+        "name": "video-03.part017",
+        "size": 100663296,
+        "sha256": "3d00f963db621f678b1b2eb67c7c1ca85d866849401ee10f22e8596f2c93f4c5"
+      },
+      {
+        "name": "video-03.part018",
+        "size": 100663296,
+        "sha256": "294eb482ee3d3c7a07bf25eb54c79c867ce1ec8e4f5112f106ff79098c065f71"
+      },
+      {
+        "name": "video-03.part019",
+        "size": 100663296,
+        "sha256": "1428672cf73a3f65e9df629bb6a3722c28f9f3e7509286a04c5be33495a9f386"
+      },
+      {
+        "name": "video-03.part020",
+        "size": 100663296,
+        "sha256": "3e760eecbf5ed530c7f31f1a7d90b54df882fb170a2a537420fded8de7e22179"
+      },
+      {
+        "name": "video-03.part021",
+        "size": 100663296,
+        "sha256": "9e42ec4067d83e03f964cd93bfc1bf994abb2eea872212e13c82f62910e84240"
+      },
+      {
+        "name": "video-03.part022",
+        "size": 100663296,
+        "sha256": "8cad6449c8c867ec9d511d3dd98fa8e28642efed1a5ff0a0feccc882b1a53340"
+      },
+      {
+        "name": "video-03.part023",
+        "size": 100663296,
+        "sha256": "3aeb626ccdbeb37aaa9e8ccba8c67716c87f2264541c3513e84a64458a8feb23"
+      },
+      {
+        "name": "video-03.part024",
+        "size": 100663296,
+        "sha256": "1813d544dbe92b8be7707ea731037884dec41c1513e4c4e7cdd46cd5209027d9"
+      },
+      {
+        "name": "video-03.part025",
+        "size": 100663296,
+        "sha256": "02528ec34fa0924388c8d970773f0328b69c14fb7fc443951cf5ddbb40ef3dfa"
+      },
+      {
+        "name": "video-03.part026",
+        "size": 100663296,
+        "sha256": "be9b9b7a09ae171e216d88cacfaee0b5b196a1af260e83f0d08c373ce263ae67"
+      },
+      {
+        "name": "video-03.part027",
+        "size": 100663296,
+        "sha256": "eac583d2bd6b01c8bf225d3906859fb54c7573a8021414112fb355b535c10b55"
+      },
+      {
+        "name": "video-03.part028",
+        "size": 100663296,
+        "sha256": "4fe8b8f203f030a3780986e6cade27a0600676e41e9e2177b4102c2186376321"
+      },
+      {
+        "name": "video-03.part029",
+        "size": 100663296,
+        "sha256": "9cce4e246372faf4f214d1fecdc43ebd57bd72d6140d470f462c9b37a21912b2"
+      },
+      {
+        "name": "video-03.part030",
+        "size": 100663296,
+        "sha256": "8ed094513db251f814be21f2870838fc28b2931384ed3a427ecd6acfa2abea07"
+      },
+      {
+        "name": "video-03.part031",
+        "size": 100663296,
+        "sha256": "37d674518b19fd7fa9241fbb1873386686ac37c251eb999a22033483af1bf38e"
+      },
+      {
+        "name": "video-03.part032",
+        "size": 100663296,
+        "sha256": "fd38260c9327cee15630f2ff8b4532087d70fa14ae70daadf3bec1f8b2c1d7cf"
+      },
+      {
+        "name": "video-03.part033",
+        "size": 100663296,
+        "sha256": "75f418385909106a0bd6b0de9eb59d2d0cba4f96d0d22ca4f1625148f2825c0f"
+      },
+      {
+        "name": "video-03.part034",
+        "size": 100663296,
+        "sha256": "f5bb238c7b45d8bc1108fa101b0930b5e47d27c7db3df1d936966a8881f01bb7"
+      },
+      {
+        "name": "video-03.part035",
+        "size": 100663296,
+        "sha256": "345f9cf70291c12190a6ba2dde7517f183c4ae322d99d6d6dacdad858fdfe8cd"
+      },
+      {
+        "name": "video-03.part036",
+        "size": 100663296,
+        "sha256": "d408b85be2068f3fe6ebd659b2c4a9e150a907c72e5666caaca932665770ddb7"
+      },
+      {
+        "name": "video-03.part037",
+        "size": 100663296,
+        "sha256": "727908bdd8ad213cd8abe0fae2b7d3f3773ff9b0fe3ed070492b2dc3fd559c7d"
+      },
+      {
+        "name": "video-03.part038",
+        "size": 35569115,
+        "sha256": "ece50d480d559b7faff06eccc6fb0f5e83e24a80cad2fa9c23c5ad959f3fb8b2"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250304180950_0350_D.MP4",
+    "group": "videos",
+    "size": 1955478189,
+    "sha256": "1f1ad81be247e26ee4ae55e8e1942aeb73fa3181e2ad11cfddac51deb37fc090",
+    "parts": [
+      {
+        "name": "video-04.part001",
+        "size": 100663296,
+        "sha256": "9e81a84aa93090ad91fb7ed52572ec976215dc95ea975832bcde51e160f3e5e5"
+      },
+      {
+        "name": "video-04.part002",
+        "size": 100663296,
+        "sha256": "61db989bf0395a3d1e83e6bb06be0174d7e34b8ea61638ad42e0cf176fb907ea"
+      },
+      {
+        "name": "video-04.part003",
+        "size": 100663296,
+        "sha256": "5b470da7722327431cf969dc89d1f7e5258741b1ba55c7d01fd65313e9422e90"
+      },
+      {
+        "name": "video-04.part004",
+        "size": 100663296,
+        "sha256": "131ced4b1ace7c49c1de706d9b87d8a2de291e9cce4e21f19d111230be5c3354"
+      },
+      {
+        "name": "video-04.part005",
+        "size": 100663296,
+        "sha256": "a853c0292f4dc3b93a535f5f6d661469b543e918338a64c39e11546210220e6c"
+      },
+      {
+        "name": "video-04.part006",
+        "size": 100663296,
+        "sha256": "b65e9b914a733a9dbe0cf699a54a445dd16c7bf1ae322b821d08a96a98793ebf"
+      },
+      {
+        "name": "video-04.part007",
+        "size": 100663296,
+        "sha256": "717a702bf415aa2bf565c01b6a1b103a9e809a2286f26a51f0b3bb1ff9c016ea"
+      },
+      {
+        "name": "video-04.part008",
+        "size": 100663296,
+        "sha256": "c68e31f98eeb31362c222b15839874a0ca9d75c8037784689ddee96d818ee14b"
+      },
+      {
+        "name": "video-04.part009",
+        "size": 100663296,
+        "sha256": "731268e2dc11d1ddddbbfa61b8393bf1a6397e08fa80d43c52404cea67d59bc2"
+      },
+      {
+        "name": "video-04.part010",
+        "size": 100663296,
+        "sha256": "c5f0ce15101cf7719afffd37e6bb3b8d191c1e43a8d4ba1559e845c3c6a0bbfc"
+      },
+      {
+        "name": "video-04.part011",
+        "size": 100663296,
+        "sha256": "930743c80474105971f8fed3087000fa6e9705c8481703c4eff19ad71004748e"
+      },
+      {
+        "name": "video-04.part012",
+        "size": 100663296,
+        "sha256": "84017c696524136a54cd18f7eb714bff494c8c833c7cd420eaa58ac8d015d643"
+      },
+      {
+        "name": "video-04.part013",
+        "size": 100663296,
+        "sha256": "704069090cbcc9be4d1bb9466683fcea4b95080a148fd67d0dece51f2e1f5243"
+      },
+      {
+        "name": "video-04.part014",
+        "size": 100663296,
+        "sha256": "eae0101c6513053dde0f878eb03d8228cfdd83781e5fce8b1327dc91513b3cd0"
+      },
+      {
+        "name": "video-04.part015",
+        "size": 100663296,
+        "sha256": "10edc51f6333232ea82133e2915ffb0b820fd1168bde560ba5b640cb8453e5a3"
+      },
+      {
+        "name": "video-04.part016",
+        "size": 100663296,
+        "sha256": "b9ddf760c048f70fbbc602e9b06b06707cef028819871ab318af0869701d4042"
+      },
+      {
+        "name": "video-04.part017",
+        "size": 100663296,
+        "sha256": "e7a8e8d041881a7b155548a157b82a42755c731e9e26ad1ea6f22882b939b9ca"
+      },
+      {
+        "name": "video-04.part018",
+        "size": 100663296,
+        "sha256": "434e746df7a5181595cf28e53fd7da5644e09a7c602af006292ebb1d3afe3206"
+      },
+      {
+        "name": "video-04.part019",
+        "size": 100663296,
+        "sha256": "f6d1f023e91e94e3ab2d4ece9c650d388ab35b2b9a9b9e43dd389b80801a62e2"
+      },
+      {
+        "name": "video-04.part020",
+        "size": 42875565,
+        "sha256": "d93ea42cdd77edf0e20db2770eaaa6edb8e96b12ba114377c6276c89fae3d61a"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306174706_0355_D.MP4",
+    "group": "videos",
+    "size": 1116910909,
+    "sha256": "f3e76ffe42fbd2096af2cea30c66606fe6103d9e61ce94911a097d81c2fb8cff",
+    "parts": [
+      {
+        "name": "video-05.part001",
+        "size": 100663296,
+        "sha256": "8dd267a55352933171fff600fb4395bfd4bcb6ffb294a95764e5de5ca8f2899d"
+      },
+      {
+        "name": "video-05.part002",
+        "size": 100663296,
+        "sha256": "3c775de705b106ffbda9719ab9a63c6ebebd5f995b0b969877b180321a6d3cc3"
+      },
+      {
+        "name": "video-05.part003",
+        "size": 100663296,
+        "sha256": "eaa193b1d60be059a9c0394fecda52ee0d0de485a2f519783389ad4a91563f33"
+      },
+      {
+        "name": "video-05.part004",
+        "size": 100663296,
+        "sha256": "0afb6d471b6ceb07828c0df1e8282e8dccc04c5e975cb7919b2ee91abde18603"
+      },
+      {
+        "name": "video-05.part005",
+        "size": 100663296,
+        "sha256": "84666f7429d6c21709e0646cbf746e69a6d0c82d18fccbce4ae38d74d208889e"
+      },
+      {
+        "name": "video-05.part006",
+        "size": 100663296,
+        "sha256": "0bf683ecbddcc38acea14c6dec86fe27bd7535346e01a9a622b4456e3e2cb7a8"
+      },
+      {
+        "name": "video-05.part007",
+        "size": 100663296,
+        "sha256": "9ad4761a6886dbedf4fb4b55660670cce5d3ac718fcaa2229b998eb1dfed7408"
+      },
+      {
+        "name": "video-05.part008",
+        "size": 100663296,
+        "sha256": "3e357804db38b0a8a4b49a1db875806c0cfdfa9f1c17e4fbb62337c483956e99"
+      },
+      {
+        "name": "video-05.part009",
+        "size": 100663296,
+        "sha256": "2e06eff8fa04f38f87a733cac6156e37213315ae699a98b0dbd2b3f37b246831"
+      },
+      {
+        "name": "video-05.part010",
+        "size": 100663296,
+        "sha256": "3608b963fbe42d42852e2dc7fdc7a2c290236941fbcfd16ce9b69ca3f7044b77"
+      },
+      {
+        "name": "video-05.part011",
+        "size": 100663296,
+        "sha256": "f517554ef4baef6817d1dcec7b9590737c33e31410046bfa41c8df428f5b7dbd"
+      },
+      {
+        "name": "video-05.part012",
+        "size": 9614653,
+        "sha256": "68beaeb2d9813718e30fd3d24e02527e472ee1c7ad62f9dd8784d2e7e18a0317"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306175124_0357_D.MP4",
+    "group": "videos",
+    "size": 412527190,
+    "sha256": "2a9d26264586108a89bb40fc90cb4264da4b8990d0552987b4ef51b6afa7ed1a",
+    "parts": [
+      {
+        "name": "video-06.part001",
+        "size": 100663296,
+        "sha256": "9075188dafcb4bcbfb190d4bbab12e0d71ba70923158a9be0573a96d3aef3888"
+      },
+      {
+        "name": "video-06.part002",
+        "size": 100663296,
+        "sha256": "1cbe4bc56ee4d5f43303788c42803871873cce3382dbfe8ed9b0dc8736436c17"
+      },
+      {
+        "name": "video-06.part003",
+        "size": 100663296,
+        "sha256": "0d0b1e163fedc7ee3bf8871fa4a09de456fa01435f643e864a950e7fe1c5ff4a"
+      },
+      {
+        "name": "video-06.part004",
+        "size": 100663296,
+        "sha256": "f52cf1582cff9d34605186d50b2e7562f3d228d8fbf1e57d09e8ae5c4b27590c"
+      },
+      {
+        "name": "video-06.part005",
+        "size": 9874006,
+        "sha256": "79f37e43bda4320834302d41aa0d74a3bb5d18e43f81206ac65d54ca9c965efa"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306175225_0358_D.MP4",
+    "group": "videos",
+    "size": 1002886279,
+    "sha256": "d90793836b024ed06981f90b29000481f9ee486929bc4cd62944f659d306cfdb",
+    "parts": [
+      {
+        "name": "video-07.part001",
+        "size": 100663296,
+        "sha256": "fe48234ced39415bc8748729dc70dd3cc7f7af0501198a22e8136cb3bf08ef69"
+      },
+      {
+        "name": "video-07.part002",
+        "size": 100663296,
+        "sha256": "fe6130a193b0965579e15fa44f4150240371e3f846fa9e148e6c2612b2766281"
+      },
+      {
+        "name": "video-07.part003",
+        "size": 100663296,
+        "sha256": "1f0d29192aa0893e65b636e4c16f23757892040dcf58dfbc6dcdc62d987d015c"
+      },
+      {
+        "name": "video-07.part004",
+        "size": 100663296,
+        "sha256": "672e5ee941cc5f4f68ae6493e33585a073be6228fb743b7608acacc84000592b"
+      },
+      {
+        "name": "video-07.part005",
+        "size": 100663296,
+        "sha256": "4ddd116a066a2c5156550a893c1c8d29fce1e8a42af6417d1cc94b5fed0dad57"
+      },
+      {
+        "name": "video-07.part006",
+        "size": 100663296,
+        "sha256": "e9a16ee4b13f24e5f2df0fc66955810bc0e549b2050eb31e0799507ef0f82a51"
+      },
+      {
+        "name": "video-07.part007",
+        "size": 100663296,
+        "sha256": "d63c60213bd335e201ca9536b85416ed2f5b01a36ab1aa4636823fe14a6df812"
+      },
+      {
+        "name": "video-07.part008",
+        "size": 100663296,
+        "sha256": "33e5d496885582c961c1203b675c3261b77e2e48a045e2ed94d84e0d4294c58a"
+      },
+      {
+        "name": "video-07.part009",
+        "size": 100663296,
+        "sha256": "ad76a8a623cbdd67fee99537f0e397e426fa09d7f490a002f8384980960f0142"
+      },
+      {
+        "name": "video-07.part010",
+        "size": 96916615,
+        "sha256": "584f93d57df8b63f8c630454c2d07f71350f2f75f27a243b3389e1f099492d8d"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306175513_0359_D.MP4",
+    "group": "videos",
+    "size": 1071489554,
+    "sha256": "fc4c3981c619234c51dfd8fac00a4596e5a79bff41997094d31124f26c02aa53",
+    "parts": [
+      {
+        "name": "video-08.part001",
+        "size": 100663296,
+        "sha256": "a96171b9a35179276d17f7228715893ed8e383f92a3a1a45304858f33b1535c4"
+      },
+      {
+        "name": "video-08.part002",
+        "size": 100663296,
+        "sha256": "cec171679643e11a68afb0212cfef7a33db357176940bf3afdabb628ce18cb6e"
+      },
+      {
+        "name": "video-08.part003",
+        "size": 100663296,
+        "sha256": "5ed03af9cb0ab0443024f21d1cfd0a8beef48c77028d013df394897a926f20c8"
+      },
+      {
+        "name": "video-08.part004",
+        "size": 100663296,
+        "sha256": "b979aafa4338fba02ee26d50a3ff10b78ae04aabb2f2a6a577331721f767f9cd"
+      },
+      {
+        "name": "video-08.part005",
+        "size": 100663296,
+        "sha256": "bf294ac82184c17209684992063d24f6ac085e7a7aed217329960947d91da735"
+      },
+      {
+        "name": "video-08.part006",
+        "size": 100663296,
+        "sha256": "97366bf7648ec6ed511750d37507df79a3e467ef99b7141c3c8b6936f771dbdd"
+      },
+      {
+        "name": "video-08.part007",
+        "size": 100663296,
+        "sha256": "4e037c0b2c6c7df2a815faa796f9e67b029aa51c6d5df4f83d0d4dd69589a089"
+      },
+      {
+        "name": "video-08.part008",
+        "size": 100663296,
+        "sha256": "56711bef160899d248908be02f5336cb75f380c7f7ae3d88dd365714d88ae816"
+      },
+      {
+        "name": "video-08.part009",
+        "size": 100663296,
+        "sha256": "d04aa0203f4e5536c3eecc72a20baeedb765df22438b58f2eb73e4a8fbe84b0a"
+      },
+      {
+        "name": "video-08.part010",
+        "size": 100663296,
+        "sha256": "51196c91d6649529462b6fa84001928e90fdb2ae9346043430dddfc5ca267dc0"
+      },
+      {
+        "name": "video-08.part011",
+        "size": 64856594,
+        "sha256": "b304a9079dff73a7d2646e4005810c0d688af1464943f44ae0c0affd0c7b1d3b"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306175735_0360_D.MP4",
+    "group": "videos",
+    "size": 759483268,
+    "sha256": "6b716a8abf9bf9e6fdf309efd1efbfc44c482f236ec320c114259b48e64f4b73",
+    "parts": [
+      {
+        "name": "video-09.part001",
+        "size": 100663296,
+        "sha256": "48515b95d68cb69d6ce53d6328e7426ad013fab1469833d609a03678dfca036e"
+      },
+      {
+        "name": "video-09.part002",
+        "size": 100663296,
+        "sha256": "13c442923bf7e0ef4f86d0ddcd36b25c0945755e7aab3c719444b39e4f7f2c49"
+      },
+      {
+        "name": "video-09.part003",
+        "size": 100663296,
+        "sha256": "47182036feb6a9868f5062f0c2ec401d6ddd940f8af43083e552c887951e9422"
+      },
+      {
+        "name": "video-09.part004",
+        "size": 100663296,
+        "sha256": "f999b3543ee0531825ced54d6cca4bf862df96305a26785ecd3c9369130805ae"
+      },
+      {
+        "name": "video-09.part005",
+        "size": 100663296,
+        "sha256": "325d4ac963c7df0247d29865685386d2154b4bcc981ecb6f714de984e4453c61"
+      },
+      {
+        "name": "video-09.part006",
+        "size": 100663296,
+        "sha256": "864d0ffcd05343b20695ff47bd0771271b0f49c20dda014b61ddfcee4a819477"
+      },
+      {
+        "name": "video-09.part007",
+        "size": 100663296,
+        "sha256": "a8db1440758679ef21f05685c39622335e548c42e76619804c836f05a4f8182f"
+      },
+      {
+        "name": "video-09.part008",
+        "size": 54840196,
+        "sha256": "0641176450589b58b3f9bbae683db6839624b1e8d0b6daea0098a8acb354c89a"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306180029_0361_D.MP4",
+    "group": "videos",
+    "size": 599881814,
+    "sha256": "d71c13de0d3943b05f618dd90a8dcd90ebbfe9c27784e7a40cf286bcc33c2864",
+    "parts": [
+      {
+        "name": "video-10.part001",
+        "size": 100663296,
+        "sha256": "63d88063b4830740d3411e83a7882a0065754f7fce9f46bb9b3f5a387fb19adb"
+      },
+      {
+        "name": "video-10.part002",
+        "size": 100663296,
+        "sha256": "3099bc75d79138ee4ffa4bbacd89acf0d03b50606d484639792901b810bd03b1"
+      },
+      {
+        "name": "video-10.part003",
+        "size": 100663296,
+        "sha256": "6f44cfa3810a6fcd59006a0088b7ded218ee541f1409c4ba0528dc3b8b6bc312"
+      },
+      {
+        "name": "video-10.part004",
+        "size": 100663296,
+        "sha256": "111428b3863893e4b8b9b5f9796b7c4db91ecb7edc4b045c0aef8914493a7c13"
+      },
+      {
+        "name": "video-10.part005",
+        "size": 100663296,
+        "sha256": "bf6436b9f8c6bc985501c03ad910d12ac9f54deae32d4a298452f3b7aefdc157"
+      },
+      {
+        "name": "video-10.part006",
+        "size": 96565334,
+        "sha256": "fe85e98986a6d5a9b7c4bf0aa25df478dd2acadad752428550710cfb57aa0200"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306180202_0362_D.MP4",
+    "group": "videos",
+    "size": 82514914,
+    "sha256": "fa585218c1404090338f609ab031ca14f2c34b731a7e65efc7df850d19c8f7c7",
+    "parts": [
+      {
+        "name": "video-11.part001",
+        "size": 82514914,
+        "sha256": "fa585218c1404090338f609ab031ca14f2c34b731a7e65efc7df850d19c8f7c7"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306180311_0363_D.MP4",
+    "group": "videos",
+    "size": 326634323,
+    "sha256": "a2e9ce5cd61b8041c89a3b13a50e363c0cfc31d0662d1a2fd628b8bf9969cb12",
+    "parts": [
+      {
+        "name": "video-12.part001",
+        "size": 100663296,
+        "sha256": "174f74a43df740c0d5a9872b4a567e87f9e4a7a91c22a54e5881c722b629a614"
+      },
+      {
+        "name": "video-12.part002",
+        "size": 100663296,
+        "sha256": "f82814087d3e8a7208f961f1222c9d4cd378b3644e33d9cb0fec95d881c2f6b0"
+      },
+      {
+        "name": "video-12.part003",
+        "size": 100663296,
+        "sha256": "529c4b37eab025c309eb5c5b90f13b4e7e3fe97132f996b32eb29c2d3ff4595f"
+      },
+      {
+        "name": "video-12.part004",
+        "size": 24644435,
+        "sha256": "e463e915f8c59e50aa6d907d0dcfa3e95e87a6b43b2f8876a901a384ebd87a36"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306180349_0364_D.MP4",
+    "group": "videos",
+    "size": 412328787,
+    "sha256": "745f48c3765c8631691d42e7d07563f5322c458160b59c006e0aad7601001e11",
+    "parts": [
+      {
+        "name": "video-13.part001",
+        "size": 100663296,
+        "sha256": "3ae7c270ba8345071a07ab48003dc64596e0360074eced45361fc49d3cb7af20"
+      },
+      {
+        "name": "video-13.part002",
+        "size": 100663296,
+        "sha256": "050b4d5ac4ff787ba48411d5b56c44e58551b2bebf4fbc418f27850b974e609a"
+      },
+      {
+        "name": "video-13.part003",
+        "size": 100663296,
+        "sha256": "62a07d8fc44f929f633ecf7d019661a8f0d070dcbb9480f95b15d1b55e108a48"
+      },
+      {
+        "name": "video-13.part004",
+        "size": 100663296,
+        "sha256": "bca586d4b7a7928c213a4d11b3d22f2593fb707ffb78dd6b7cece5ba6c15fe89"
+      },
+      {
+        "name": "video-13.part005",
+        "size": 9675603,
+        "sha256": "61021d8553fe857bbe917a683ad1d16d8af24de66bf3c4584164869c10b4ab00"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306180523_0365_D.MP4",
+    "group": "videos",
+    "size": 502644206,
+    "sha256": "2536b456568d8f63b8295a90b769c7a3024719adebac8d7171532cbb5802aec4",
+    "parts": [
+      {
+        "name": "video-14.part001",
+        "size": 100663296,
+        "sha256": "86b5fe09b16fd276c3968de63f2f1a8321cbc3edbc217ecf2669fb9212e8edd9"
+      },
+      {
+        "name": "video-14.part002",
+        "size": 100663296,
+        "sha256": "6c54436aa34c9be1b6b192052e583b50215eb64e5590d83f6c410804305cfd91"
+      },
+      {
+        "name": "video-14.part003",
+        "size": 100663296,
+        "sha256": "7d8ebef26c5e99e27fa8049b03b7f3d4e08fd0529cb0c0dfcd25c657079459b7"
+      },
+      {
+        "name": "video-14.part004",
+        "size": 100663296,
+        "sha256": "0e136e88a12335837fd1954e250f1a3ed839ae19adb3d7b587f6ec05080f1ac5"
+      },
+      {
+        "name": "video-14.part005",
+        "size": 99991022,
+        "sha256": "626037c6868c0322805ff65c449cfc10cd6fcb1a119c27f50f0a05790598618b"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306180618_0366_D.MP4",
+    "group": "videos",
+    "size": 465353646,
+    "sha256": "8918d6baba36e52682404237712b8b24ba885b1795ea35363a11508e36c6756b",
+    "parts": [
+      {
+        "name": "video-15.part001",
+        "size": 100663296,
+        "sha256": "506523cf92be370f425b6dd9a8eead6682e3618406eeb66c892ec65d253701c3"
+      },
+      {
+        "name": "video-15.part002",
+        "size": 100663296,
+        "sha256": "07388c790fd70cdd94b98cc0238a44de58e1b9084697e517696a7b0c633b4663"
+      },
+      {
+        "name": "video-15.part003",
+        "size": 100663296,
+        "sha256": "9fa3eaa8ede02080e26fb546a01b7538436ef87175ea2faf23e2e2b76755ac18"
+      },
+      {
+        "name": "video-15.part004",
+        "size": 100663296,
+        "sha256": "96e85a3fd1eec3dfc5379db59402a43e5cf8c563f6f75ee28951843ff9715b87"
+      },
+      {
+        "name": "video-15.part005",
+        "size": 62700462,
+        "sha256": "af1de901d2490ffb434afc7ccbb83502b2e7b53ea48dfc2e5cfe911225f15265"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306181009_0367_D.MP4",
+    "group": "videos",
+    "size": 319699873,
+    "sha256": "47737387cdb4f49d780082513fd3928b107b2e86ec93ab9ef998284025328f83",
+    "parts": [
+      {
+        "name": "video-16.part001",
+        "size": 100663296,
+        "sha256": "6d138546718d74958eb0e248d83102ee85f34abcd531f5d1ac28ba4dd326e717"
+      },
+      {
+        "name": "video-16.part002",
+        "size": 100663296,
+        "sha256": "50838017b15406a84025cbea78e37d860644e591daa844d11f43ac5749f58df5"
+      },
+      {
+        "name": "video-16.part003",
+        "size": 100663296,
+        "sha256": "4f8410ee72f92b1af46c4ad49adb13c9a322d76cd4f47d5d89c2ab7efdf588b5"
+      },
+      {
+        "name": "video-16.part004",
+        "size": 17709985,
+        "sha256": "8517a4b27302709490c28cffe97e7eb6bdb219ad909d83b549f24d4afec1d5d1"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306181130_0368_D.MP4",
+    "group": "videos",
+    "size": 26576440,
+    "sha256": "abb97aa18a137d2a1f19011ecbe5f49a98d13859862448867f8378a516809e78",
+    "parts": [
+      {
+        "name": "video-17.part001",
+        "size": 26576440,
+        "sha256": "abb97aa18a137d2a1f19011ecbe5f49a98d13859862448867f8378a516809e78"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306181143_0369_D.MP4",
+    "group": "videos",
+    "size": 612475377,
+    "sha256": "e51bfa64b087c245e8eb631b8ccd188ea9171af0eb8d263d7b2935e6526c87c5",
+    "parts": [
+      {
+        "name": "video-18.part001",
+        "size": 100663296,
+        "sha256": "9ef77d1c60fc890903362049d642b771514ecf92dc521e651d10ffda1d6a1904"
+      },
+      {
+        "name": "video-18.part002",
+        "size": 100663296,
+        "sha256": "cddbeacc25c4d64a9877cb208a6445f9a3f2d0f58d2870426317e46de94fd2fc"
+      },
+      {
+        "name": "video-18.part003",
+        "size": 100663296,
+        "sha256": "aff953a3a08f63971bbe2f7c407a6fe78b8600391d940849983a18f4f9b7a023"
+      },
+      {
+        "name": "video-18.part004",
+        "size": 100663296,
+        "sha256": "6311df67618e64ac45a894bdf2c9cbf879e146955719b4334875563b97bc73be"
+      },
+      {
+        "name": "video-18.part005",
+        "size": 100663296,
+        "sha256": "b33ac43f6b96eb426cfb0a2d695d51439b723fd9a71d3381a49a5a5502b2b210"
+      },
+      {
+        "name": "video-18.part006",
+        "size": 100663296,
+        "sha256": "0c59938d4ab6083076be4b403052861dd2cf30b30830494ad929e6ac0f13e266"
+      },
+      {
+        "name": "video-18.part007",
+        "size": 8495601,
+        "sha256": "5f704b2cb8484c0e47094a935e5c084ab47c610f54cbb22392273a781a1fc6e8"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306181317_0370_D.MP4",
+    "group": "videos",
+    "size": 1562821007,
+    "sha256": "576e55187c1fc0baf3de465a492ec1263a1a561f114b677b5c40957768d3c62e",
+    "parts": [
+      {
+        "name": "video-19.part001",
+        "size": 100663296,
+        "sha256": "baf9bad07128a04de23a11de9decde9ccbbf50308c98cfc95b9293fc0e7c8f00"
+      },
+      {
+        "name": "video-19.part002",
+        "size": 100663296,
+        "sha256": "913e935fd78e989338fb385e45e3a5dea450bd0b47d7a2807c705899619be0b4"
+      },
+      {
+        "name": "video-19.part003",
+        "size": 100663296,
+        "sha256": "ea2380d14fcb2497ea474f30a882689d1f4aeacfc0c1b6f8b6ece380e3a763cf"
+      },
+      {
+        "name": "video-19.part004",
+        "size": 100663296,
+        "sha256": "4018e34b3eecacc46fb7be0061af944cf7f2796ef04669bdb936c63f9854110e"
+      },
+      {
+        "name": "video-19.part005",
+        "size": 100663296,
+        "sha256": "dd3b613c688c68bb3d0a7a8ecb8b375ab07f72070c68d30081876f406838608c"
+      },
+      {
+        "name": "video-19.part006",
+        "size": 100663296,
+        "sha256": "dd23c4bc770ebdfe640ead3c36ec4b04d4384759c1dba9a069b4456508b59d28"
+      },
+      {
+        "name": "video-19.part007",
+        "size": 100663296,
+        "sha256": "0f77e8f473b009c6eff0f9e60514e4bfe1956d079a413b3019f44ca775e2687a"
+      },
+      {
+        "name": "video-19.part008",
+        "size": 100663296,
+        "sha256": "966c080e36280e09a5e85088deb6541aed196b329affbd783fe16b8771dc79a5"
+      },
+      {
+        "name": "video-19.part009",
+        "size": 100663296,
+        "sha256": "ab2f89ae36c5e0220c5250e677f861be45c49232eba2ed4d2672e9166370bb20"
+      },
+      {
+        "name": "video-19.part010",
+        "size": 100663296,
+        "sha256": "d646d1681d789664e1eea36e85615dc704abc84b7e99ae09b019407a59dbf84c"
+      },
+      {
+        "name": "video-19.part011",
+        "size": 100663296,
+        "sha256": "44fb1ba7468a619804635ab9704def07c89439995ae87c50fa45efd2ef6fb2cc"
+      },
+      {
+        "name": "video-19.part012",
+        "size": 100663296,
+        "sha256": "16b8b000f343d0334d83a34a0fc126ac4a907a528ae15506b49775a0c39d7c7c"
+      },
+      {
+        "name": "video-19.part013",
+        "size": 100663296,
+        "sha256": "c388372f360c28dbda611ccd3312f7cff1c07f4603367134cfe9aeb411df83aa"
+      },
+      {
+        "name": "video-19.part014",
+        "size": 100663296,
+        "sha256": "df3f8fe3fa8c7568058ab3d2ef28ad60779a3694acff6b5b6d746d29d4b039cc"
+      },
+      {
+        "name": "video-19.part015",
+        "size": 100663296,
+        "sha256": "8c24a273d2dce70691812129a50d58069acf37a0200c92d7ff6ec9cc60682311"
+      },
+      {
+        "name": "video-19.part016",
+        "size": 52871567,
+        "sha256": "d22e3ee65a823932a24495e5b0f93c0de23bb3783f9995f5bd7cc92f9521c140"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306181608_0371_D.MP4",
+    "group": "videos",
+    "size": 5075610,
+    "sha256": "87f5d7250ba453e6995b96c21aa4af1b93fbb0e9096786c62a5da20d5c20df02",
+    "parts": [
+      {
+        "name": "video-20.part001",
+        "size": 5075610,
+        "sha256": "87f5d7250ba453e6995b96c21aa4af1b93fbb0e9096786c62a5da20d5c20df02"
+      }
+    ]
+  },
+  {
+    "path": "originals/DJI_20250306181622_0372_D.MP4",
+    "group": "videos",
+    "size": 124499386,
+    "sha256": "831731c4a6b08a415e1b44ac46540da1eb1c8fb61eff30cc53f5ce79f9880cb6",
+    "parts": [
+      {
+        "name": "video-21.part001",
+        "size": 100663296,
+        "sha256": "fbd4a85792466f7abbf3a6b8389b9d3ba53eac604a1228a6c6fadd1a8dcb7308"
+      },
+      {
+        "name": "video-21.part002",
+        "size": 23836090,
+        "sha256": "1dc2a82e99a4635177f0abe0e4ae4930383869852734628d4f5e6569f61c86c6"
+      }
+    ]
+  },
+  {
+    "path": "originals/体育馆侧面环绕.MP4",
+    "group": "videos",
+    "size": 580815650,
+    "sha256": "3a1a4686af571538dc7a80bb22671a218235ee19c98542349d061ed0d5fb077a",
+    "parts": [
+      {
+        "name": "video-22.part001",
+        "size": 100663296,
+        "sha256": "b494ea344327ad5a1b4bd358a04d28e4025636c1aa773f8448f3dfd9e34bc028"
+      },
+      {
+        "name": "video-22.part002",
+        "size": 100663296,
+        "sha256": "737587a5830a14b9c359064c9b7ed008616f0837699d418a97303ae3d3563638"
+      },
+      {
+        "name": "video-22.part003",
+        "size": 100663296,
+        "sha256": "aa83923bf014907ad17f4b027af66dc68333094fae14910acd93cb26e4addfbf"
+      },
+      {
+        "name": "video-22.part004",
+        "size": 100663296,
+        "sha256": "7723666b3fe28a032668e0bb21785986870a123c850ae431e063f1fa0688a788"
+      },
+      {
+        "name": "video-22.part005",
+        "size": 100663296,
+        "sha256": "c6c77c6b60827e6d5abe7ca814d4d39e6ce332bb918d5fcf53cd73ff2a343b42"
+      },
+      {
+        "name": "video-22.part006",
+        "size": 77499170,
+        "sha256": "212c48a8e41a9ea9fb4bbf9be31aa5842e95317ff4912e790a238988770f5724"
+      }
+    ]
+  },
+  {
+    "path": "originals/南区来回扫描.MP4",
+    "group": "videos",
+    "size": 658754325,
+    "sha256": "e7144a62001a15867c587a4d7b8a341f56877fcd622d63f9c1b414704cce983c",
+    "parts": [
+      {
+        "name": "video-23.part001",
+        "size": 100663296,
+        "sha256": "3d33a1fb4eafe483ee438e0fd7f6ab05fe353d981dd0b359d074468e1b25790b"
+      },
+      {
+        "name": "video-23.part002",
+        "size": 100663296,
+        "sha256": "3f8f216a8dfcd6bf75c99ca12d715cd270c1caaf2c197869ebca882e61dce434"
+      },
+      {
+        "name": "video-23.part003",
+        "size": 100663296,
+        "sha256": "15375af4f801a1287bfd296cb6760c796ea6e360925586a351a22d6d94ab6c19"
+      },
+      {
+        "name": "video-23.part004",
+        "size": 100663296,
+        "sha256": "39e74606820c07edc77ab82baa40e1ea95d0066db9a8c2e9478296d2754186c5"
+      },
+      {
+        "name": "video-23.part005",
+        "size": 100663296,
+        "sha256": "82f6ccf87d8237342cbdba26b1cf3172dfa57b3d93a01e265b615a44c6031e28"
+      },
+      {
+        "name": "video-23.part006",
+        "size": 100663296,
+        "sha256": "f3aed3580ccb8b608d3cfe3d11a38455bdb2b7224e20dc863fe9248060676d41"
+      },
+      {
+        "name": "video-23.part007",
+        "size": 54774549,
+        "sha256": "07262c0424b88f8920efbfa3becd03ca53eb7941e3149e9dd962c65b58e3ff6d"
+      }
+    ]
+  },
+  {
+    "path": "originals/宿舍楼侧面环绕.MP4",
+    "group": "videos",
+    "size": 962542161,
+    "sha256": "64fc2d479046c2dd4b1498682bf508c497754605e0aca8bb819cb945b5bb9de5",
+    "parts": [
+      {
+        "name": "video-24.part001",
+        "size": 100663296,
+        "sha256": "fd315b68db3dceecc46d791b07b0c88a649ac24654ebf3962c3ceb7985e0231c"
+      },
+      {
+        "name": "video-24.part002",
+        "size": 100663296,
+        "sha256": "cbc74c960dd3038eec9ec71e1d71240498c370c46862974b5905222f7cfaae0a"
+      },
+      {
+        "name": "video-24.part003",
+        "size": 100663296,
+        "sha256": "53436799bb6adad8cf3fa115e1c07473be291506b91f6527e321a057f3c54e00"
+      },
+      {
+        "name": "video-24.part004",
+        "size": 100663296,
+        "sha256": "06fc56d7f89629c5f125c033c1f713481838e7493d14f23c748a50b99c372090"
+      },
+      {
+        "name": "video-24.part005",
+        "size": 100663296,
+        "sha256": "f6b7f3e956ae056a45b234ffcfdd7b8354bdf1aea628a000e63dc1a19b161e88"
+      },
+      {
+        "name": "video-24.part006",
+        "size": 100663296,
+        "sha256": "f0267acb9a367dbb4cfd2de4ccb1d66390f005b5399a6a25bbfcbf6eb31810e3"
+      },
+      {
+        "name": "video-24.part007",
+        "size": 100663296,
+        "sha256": "9c85defe2b0144f12058c8c6d1fa11901ab15e3b42dbd74dd9c7ad7c98e76148"
+      },
+      {
+        "name": "video-24.part008",
+        "size": 100663296,
+        "sha256": "054d8ade56a9107e62016bda83d93c0074b0af610849542f86bec0738ea88845"
+      },
+      {
+        "name": "video-24.part009",
+        "size": 100663296,
+        "sha256": "efcf2318cf3c3f96d10e98008d3e51e50ea0655791bdda07dc3fa9bf3552c393"
+      },
+      {
+        "name": "video-24.part010",
+        "size": 56572497,
+        "sha256": "eae6a78d9e8233b534081ec4923df00e48af5909147fb73664ecd6a8b3e86f3e"
+      }
+    ]
+  },
+  {
+    "path": "originals/教学楼正面 .MP4",
+    "group": "videos",
+    "size": 176136308,
+    "sha256": "5d8ce6d9c04ed365c3a131a664fdac70aafab15ce86d963c2b24b3c2bb1d53bd",
+    "parts": [
+      {
+        "name": "video-25.part001",
+        "size": 100663296,
+        "sha256": "0af3f7390d7086da4a16b7958afa89463d038f3b3bbd5b0e59abc6bd3892e9ab"
+      },
+      {
+        "name": "video-25.part002",
+        "size": 75473012,
+        "sha256": "d17c172ce16fca36ab6c8cca40bef374a45586705daa96c314050df0023f6fe5"
+      }
+    ]
+  },
+  {
+    "path": "originals/教学楼环绕扫描.MP4",
+    "group": "videos",
+    "size": 586668748,
+    "sha256": "4422f6d19d38fe787743e03e636febb1c243d2a906d07afd4d8f2f1ae8279130",
+    "parts": [
+      {
+        "name": "video-26.part001",
+        "size": 100663296,
+        "sha256": "56b23f331874551e34eb675cca2fd8d6097327e23985efce086107bf124ba612"
+      },
+      {
+        "name": "video-26.part002",
+        "size": 100663296,
+        "sha256": "300546f946c37788c8b297a0d5a0e0910b9b84cdcf088bc4d9ce8dddefea1833"
+      },
+      {
+        "name": "video-26.part003",
+        "size": 100663296,
+        "sha256": "bd88dde37fec7ef7f1a68332f27fd24a65be456b38f153f700fe0205f801c14f"
+      },
+      {
+        "name": "video-26.part004",
+        "size": 100663296,
+        "sha256": "e5e08f3a85a97e69ed424106b295144957ba867ba7455a26690f7dbad1608a3e"
+      },
+      {
+        "name": "video-26.part005",
+        "size": 100663296,
+        "sha256": "a0c3ce11045597bcecc547336e7369e778ea8c48d236c629fd885aa8fc2ee72d"
+      },
+      {
+        "name": "video-26.part006",
+        "size": 83352268,
+        "sha256": "e61f708012b34351d33f1bf909a761f7cd232c95b28020b11fce056758d87e90"
+      }
+    ]
+  },
+  {
+    "path": "work/school.db",
+    "group": "archive",
+    "size": 453251072,
+    "sha256": "a544f551c2ac462e545d38bcd094b7cd203ae48787871b93fb64913bf4ca4b7a",
+    "parts": [
+      {
+        "name": "history-453251072.part001",
+        "size": 100663296,
+        "sha256": "3514d20f5e33a3f4ab9f7a9cea6413501791d02afe9acc9ea83d14f525411910"
+      },
+      {
+        "name": "history-453251072.part002",
+        "size": 100663296,
+        "sha256": "e05776852727e742683171b46d59cbac9f928ceac7bc3b642d96c6a64e686a88"
+      },
+      {
+        "name": "history-453251072.part003",
+        "size": 100663296,
+        "sha256": "7a73e7bfe84c2fa69eabf42e45e0954e89eb0314169187581f42f06d4834a513"
+      },
+      {
+        "name": "history-453251072.part004",
+        "size": 100663296,
+        "sha256": "087132e113d006fd594b751a77c7909ff248f5054d5b1784166f4d814dac97e5"
+      },
+      {
+        "name": "history-453251072.part005",
+        "size": 50597888,
+        "sha256": "f3309241eea0b41961e7bf40cb42314fc9d006f3a76d85c5f9f6fdd065537ffa"
+      }
+    ]
+  },
+  {
+    "path": "outputs/东莞中学_精修02_流畅版.blend",
+    "group": "archive",
+    "size": 84457086,
+    "sha256": "e32fe34540d3fa0ace916d3d98c89199f73b5927167d58aacb94c8f92ffc4597",
+    "parts": [
+      {
+        "name": "history-84457086.part001",
+        "size": 84457086,
+        "sha256": "e32fe34540d3fa0ace916d3d98c89199f73b5927167d58aacb94c8f92ffc4597"
+      }
+    ]
+  },
+  {
+    "path": "outputs/东莞中学_精修03_流畅版.blend",
+    "group": "archive",
+    "size": 91109459,
+    "sha256": "0f7c10ecf56fa36ec502dadbc5ffc398fb97fbe7ff0afcdab9e917a009ac9cc3",
+    "parts": [
+      {
+        "name": "history-91109459.part001",
+        "size": 91109459,
+        "sha256": "0f7c10ecf56fa36ec502dadbc5ffc398fb97fbe7ff0afcdab9e917a009ac9cc3"
+      }
+    ]
+  },
+  {
+    "path": "outputs/东莞中学_精修04_流畅版.blend",
+    "group": "archive",
+    "size": 98209221,
+    "sha256": "7cf612897372d072af8d5a6469f8b67a65e20bb25eacd992f50d8b1f44dcad1b",
+    "parts": [
+      {
+        "name": "history-98209221.part001",
+        "size": 98209221,
+        "sha256": "7cf612897372d072af8d5a6469f8b67a65e20bb25eacd992f50d8b1f44dcad1b"
+      }
+    ]
+  },
+  {
+    "path": "outputs/东莞中学_精修05_流畅版.blend",
+    "group": "archive",
+    "size": 103408534,
+    "sha256": "ae536faa236c7072f033509caa7522eb74157ecee125064afbe59540569a1c45",
+    "parts": [
+      {
+        "name": "history-103408534.part001",
+        "size": 100663296,
+        "sha256": "f6edcfc07c714d29459bd8e2b7fd81d7fac71ee92d1b557ecafd88be9f9b81e1"
+      },
+      {
+        "name": "history-103408534.part002",
+        "size": 2745238,
+        "sha256": "7a8082fc47d1df28d0d3b66f6970e21e6df24b05dd8c85570e2bfe9ddd485bbf"
+      }
+    ]
+  },
+  {
+    "path": "outputs/东莞中学_精修06_流畅版.blend",
+    "group": "archive",
+    "size": 103430038,
+    "sha256": "1535d7477951d620125a293b979b5916c24f01ac189076f96648a52c5c27e4c3",
+    "parts": [
+      {
+        "name": "history-103430038.part001",
+        "size": 100663296,
+        "sha256": "a6b5252e74b924349092ef8f1fc0c0db57f2afa365b6da48666b0399b092b378"
+      },
+      {
+        "name": "history-103430038.part002",
+        "size": 2766742,
+        "sha256": "40ae7965138dd7fa1fc7c895f338569247afdaddefc0eb47dbf9f0894f13d513"
+      }
+    ]
+  },
+  {
+    "path": "outputs/东莞中学_莞城本部_精修02.blend",
+    "group": "archive",
+    "size": 84236391,
+    "sha256": "a72e5465284e9a3f4a3b174249adf8628649717b6ac5e5d0ec5aa80e787a8b68",
+    "parts": [
+      {
+        "name": "history-84236391.part001",
+        "size": 84236391,
+        "sha256": "a72e5465284e9a3f4a3b174249adf8628649717b6ac5e5d0ec5aa80e787a8b68"
+      }
+    ]
+  },
+  {
+    "path": "outputs/东莞中学_莞城高中本部.blend",
+    "group": "archive",
+    "size": 62732613,
+    "sha256": "46e13d84911b69742b633a32c18802f2542dc50f2041e79ebbb6d66c9739bc92",
+    "parts": [
+      {
+        "name": "history-62732613.part001",
+        "size": 62732613,
+        "sha256": "46e13d84911b69742b633a32c18802f2542dc50f2041e79ebbb6d66c9739bc92"
+      }
+    ]
+  }
+]

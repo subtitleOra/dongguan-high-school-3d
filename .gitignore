@@ -1,0 +1,16 @@
+*.blend*
+*.db*
+*.MP4
+*.mp4
+*.log
+*.rgba
+*.pyc
+__pycache__/
+.cache/
+.local/
+.env*
+work/opt/
+work/*/gallery-check/
+work/*/compare-chrome/
+work/local-gallery-test/
+

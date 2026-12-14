@@ -1,0 +1,20 @@
+from pathlib import Path
+exec(Path('../v4/make.py').read_text('utf-8-sig').split("grain('灰麻石'")[0])
+gc=group(D.collections['07 南区 · 体育馆'],'19 · 体育馆台地与外窗')
+hc=group(D.collections['11 街区 · 周边民房（近似）'],'20 · 体育馆东巷')
+sc=group(D.collections['06 南区 · 操场'],'21 · 场线与球网')
+bc=group(D.collections['08 东正路 · 校门与街景'],'22 · 两院门前街景')
+grain('巷墙旧灰','928e84',.8,(1,1,.34),.47)
+grain('砖墙褪红','995240',.74,(2,2,7),.34)
+grain('白灰剥落','c9c7bf',.76,(1,1,1.2),.32)
+grain('旧陶瓦','985343',.72,(5,1,3),.5)
+grain('透水砖','757270',.68,(3,3,3),.31)
+grain('斑驳台阶','a89b89',.68,(1,1,2),.34)
+material('巷窗','2a383a',.26,.36)
+material('铝窗','9c9996',.36,.51)
+material('退黄标线','deb854',.67)
+for n in ['east','ground','road','context']:
+ if Path(n+'.py').exists():make(n)
+for p in Path('.').glob('*.md'):D.texts.new(p.stem).write(p.read_text('utf-8-sig'))
+bpy.context.preferences.filepaths.save_version=0
+bpy.ops.wm.save_as_mainfile(filepath=str(out/'东莞中学_精修05_流畅版.blend'),compress=True)

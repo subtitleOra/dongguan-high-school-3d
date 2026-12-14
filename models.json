@@ -1,0 +1,38 @@
+[
+  {
+    "path": "outputs/东莞中学_精修08_流畅版.blend",
+    "group": "start",
+    "size": 122924461,
+    "sha256": "c592ed866e28e262477ad92f7cfb55b426588d05b58c2bc240761383f62a834b",
+    "parts": [
+      {
+        "name": "campus-v8.part001",
+        "size": 100663296,
+        "sha256": "91965c866c772384b563db4525238cab60349d4df9f3bcf0bc1f5a2ed0b5bc64"
+      },
+      {
+        "name": "campus-v8.part002",
+        "size": 22261165,
+        "sha256": "c2b94b421184c19455b917c48a17577c3b9ad92469ac1f86c6c360350d1a3dc9"
+      }
+    ]
+  },
+  {
+    "path": "outputs/东莞中学_精修07_流畅版.blend",
+    "group": "build",
+    "size": 110645602,
+    "sha256": "2f2740f5c7b589d85306e7be354efe70d55934159f97f50c844f242e56e4b7bb",
+    "parts": [
+      {
+        "name": "campus-v7.part001",
+        "size": 100663296,
+        "sha256": "3894aa1e0a156b694a02c7ff81f4e01e3f6a49cccd6dcd705d673d5457d2ebea"
+      },
+      {
+        "name": "campus-v7.part002",
+        "size": 9982306,
+        "sha256": "4bd6a2f68a81648186bdbabc1e9d5e15707670152a99e414e00fd27d0eee33c5"
+      }
+    ]
+  }
+]
